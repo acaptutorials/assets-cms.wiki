@@ -1,7 +1,7 @@
 ### Playlist
 https://youtube.com/playlist?list=PLk51OcRoDPHbXE_iVwmG_UwmsYwNOPoEP
 
-### Notes
+### Tutorials
 
 - [ACAP 1.0 Duplication for New Regions Running on Localhost (Development)](https://acaptutorials.github.io/assets-cms/posts/post/?id=Teo2m6os7LZtsEi0nGWw)
 
