@@ -9,7 +9,7 @@ https://youtube.com/playlist?list=PLk51OcRoDPHbXE_iVwmG_UwmsYwNOPoEP
 
 - [ ] [01 Create GitHub Account](https://youtu.be/CPwP0dacMLo)
 - [ ] [02 Create GitHub Repositories](https://youtu.be/kQwmjdUdKk0)
-- [ ] [03 Create Firebase Projects](https://youtu.be/9v0VPrMXIlo)
+- [ ] [03 Create Firebase Projects](https://youtu.be/CgN--jl_zJ0)
 - [ ] [04 Create Render Accounts](https://youtu.be/9v0VPrMXIlo)
 - [ ] [05 Create a Semaphore Account](https://youtu.be/hUXhmA5_HTM)
 - [ ] [[NEW] 06 Initialize the Source Code Repository - Part 1/2](https://youtu.be/37bKOdfIaBY)
