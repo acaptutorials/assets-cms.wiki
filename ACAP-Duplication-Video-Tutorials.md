@@ -1,0 +1,8 @@
+- [ ] [01 Create GitHub Account](https://studio.youtube.com/video/CPwP0dacMLo/edit)
+- [ ] [02 Create GitHub Repositories](https://studio.youtube.com/video/kQwmjdUdKk0/edit)
+- [ ] [03 Create Firebase Projects](https://studio.youtube.com/video/CgN--jl_zJ0/edit)
+- [ ] [04 Create Render Accounts](https://studio.youtube.com/video/9v0VPrMXIlo/edit)
+- [ ] [05 Create a Semaphore Account](https://studio.youtube.com/video/hUXhmA5_HTM/edit)
+- [ ] [[NEW] 06 Initialize the Source Code Repository - Part 1/2](https://studio.youtube.com/video/37bKOdfIaBY/edit)
+- [ ] [[NEW] 06 Initialize the Source Code Repository - Part 2/2](https://studio.youtube.com/video/eIjBZbrnHWU/edit)
+- [ ] [07 Initialize Firebase (Firestore, Storage, Authentication)](https://studio.youtube.com/video/gJESQaT0IBQ/edit)
