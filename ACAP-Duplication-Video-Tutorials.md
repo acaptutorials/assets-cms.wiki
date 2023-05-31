@@ -1,3 +1,8 @@
+### Playlist
+https://youtube.com/playlist?list=PLk51OcRoDPHbXE_iVwmG_UwmsYwNOPoEP
+
+### Video List
+
 - [ ] [01 Create GitHub Account](https://studio.youtube.com/video/CPwP0dacMLo/edit)
 - [ ] [02 Create GitHub Repositories](https://studio.youtube.com/video/kQwmjdUdKk0/edit)
 - [ ] [03 Create Firebase Projects](https://studio.youtube.com/video/CgN--jl_zJ0/edit)
@@ -6,3 +11,11 @@
 - [ ] [[NEW] 06 Initialize the Source Code Repository - Part 1/2](https://studio.youtube.com/video/37bKOdfIaBY/edit)
 - [ ] [[NEW] 06 Initialize the Source Code Repository - Part 2/2](https://studio.youtube.com/video/eIjBZbrnHWU/edit)
 - [ ] [07 Initialize Firebase (Firestore, Storage, Authentication)](https://studio.youtube.com/video/gJESQaT0IBQ/edit)
+- [ ] 08 Server setup for localhost development 
+   - env file update
+   - npm run seed:all (using new province)
+- [ ] 09 Client setup for localhost development
+   - env file update
+- [ ] 10 GitHub Secrets Setup
+- [ ] 11 Deployment to Development environment using GitHub Actions
+- [ ] 12 Deployment to Production environment using GitHub Actions
