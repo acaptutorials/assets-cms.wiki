@@ -16,7 +16,7 @@ https://youtube.com/playlist?list=PLk51OcRoDPHbXE_iVwmG_UwmsYwNOPoEP
 - [ ] [[NEW] 06 Initialize the Source Code Repository - Part 2/2](https://youtu.be/eIjBZbrnHWU)
 - [ ] [07 Initialize Firebase (Firestore, Storage, Authentication)](https://youtu.be/gJESQaT0IBQ)
 - [ ] [08 **Server** setup for localhost development](https://youtu.be/yse71BamaoI) (Testing on Region 7)
-- [ ] 09 **Client** setup for localhost development (Testing on Region 7)
+- [ ] [09 **Client** setup for localhost development](https://youtu.be/f3icH3jmnTo) (Testing on Region 7)
 - [ ] 10 GitHub Secrets Setup
 - [ ] 11 Deployment to Development environment using GitHub Actions
 - [ ] 12 Deployment to Production environment using GitHub Actions
