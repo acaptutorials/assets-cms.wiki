@@ -12,9 +12,9 @@ https://youtube.com/playlist?list=PLk51OcRoDPHbXE_iVwmG_UwmsYwNOPoEP
 - [ ] [[NEW] 06 Initialize the Source Code Repository - Part 2/2](https://studio.youtube.com/video/eIjBZbrnHWU/edit)
 - [ ] [07 Initialize Firebase (Firestore, Storage, Authentication)](https://studio.youtube.com/video/gJESQaT0IBQ/edit)
 - [ ] 08 Server setup for localhost development (Testing on Region 7)
-   - ACAP 1.0 Duplication for New Regions Running on Localhost (Development) [[link]](https://acaptutorials.github.io/assets-cms/posts/post/?id=Teo2m6os7LZtsEi0nGWw)
+   - ACAP 1.0 Duplication for New Regions Running on Localhost [[link]](https://acaptutorials.github.io/assets-cms/posts/post/?id=Teo2m6os7LZtsEi0nGWw)
 - [ ] 09 Client setup for localhost development (Testing on Region 7)
-   - ACAP 1.0 Duplication for New Regions Running on Localhost (Development) [[link]](https://acaptutorials.github.io/assets-cms/posts/post/?id=Teo2m6os7LZtsEi0nGWw)
+   - ACAP 1.0 Duplication for New Regions Running on Localhost [[link]](https://acaptutorials.github.io/assets-cms/posts/post/?id=Teo2m6os7LZtsEi0nGWw)
 - [ ] 10 GitHub Secrets Setup
 - [ ] 11 Deployment to Development environment using GitHub Actions
 - [ ] 12 Deployment to Production environment using GitHub Actions
