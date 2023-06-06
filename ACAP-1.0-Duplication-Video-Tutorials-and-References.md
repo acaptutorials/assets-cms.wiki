@@ -18,5 +18,7 @@ https://youtube.com/playlist?list=PLk51OcRoDPHbXE_iVwmG_UwmsYwNOPoEP
 - [ ] [08 **Server** setup for localhost development](https://youtu.be/yse71BamaoI) (Testing on Region 7)
 - [ ] [09 **Client** setup for localhost development](https://youtu.be/f3icH3jmnTo) (Testing on Region 7)
 - [ ] 10 GitHub Secrets Setup
-- [ ] 11 Deployment to Development environment using GitHub Actions
+- [ ] 11 Deployment to Development Environment: Initial Website Deployment to Firebase Hosting - Part 1 / 3
+- [ ] 11 Deployment to Development Environment: Render Setup - Part 2 / 3
+- [ ] 11 Deployment to Development Environment: Using GitHub Actions - Part 3 / 3
 - [ ] 12 Deployment to Production environment using GitHub Actions
