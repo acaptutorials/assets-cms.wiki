@@ -20,5 +20,5 @@ https://youtube.com/playlist?list=PLk51OcRoDPHbXE_iVwmG_UwmsYwNOPoEP
 - [ ] **10 Deployment to Development Environment**
    - [ ] [Render Setup - Part 1 / 3](https://youtu.be/IyGmWzoFPZE)
    - [ ] [Initial Website Deployment to Firebase Hosting - Part 2 / 3](https://youtu.be/cV-9KszXEyw)
-   - [ ] [Using GitHub Actions for Deployment to Firebase Hosting and Render - Part 3 / 3](https://youtu.be/EjAK6SiuICI)
+   - [ ] [Using GitHub Actions - Part 3 / 3](https://youtu.be/EjAK6SiuICI)
 - [ ] 11 Deployment to Production environment using GitHub Actions
