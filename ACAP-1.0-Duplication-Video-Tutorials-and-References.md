@@ -22,6 +22,6 @@ https://youtube.com/playlist?list=PLk51OcRoDPHbXE_iVwmG_UwmsYwNOPoEP
    - [ ] [Initial Website Deployment to Firebase Hosting - Part 2 / 3](https://youtu.be/cV-9KszXEyw)
    - [ ] [Using GitHub Actions - Part 3 / 3](https://youtu.be/EjAK6SiuICI)
 - [ ] 11 Deployment to Production environment using GitHub Actions
-   - [ ] Render Setup - Part 1 / 2  (production) 
-   - [ ] Website Deployment to GitHub Pages - Part 2 / 3
-   - [ ] Website Deployment to GitHub Pages - Part 3 / 3
+   - [ ] [Render Setup - Part 1 / 2](https://youtu.be/_Ese9uCXizE)  (production) 
+   - [ ] [Website Deployment to GitHub Pages - Part 2 / 3](https://youtu.be/ugygzvLUynI)
+   - [ ] [Post-Processing from GitHub Pages - Part 3 / 3](https://youtu.be/qfjZtXV-8KA)
