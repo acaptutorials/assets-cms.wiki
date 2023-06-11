@@ -23,3 +23,5 @@ https://youtube.com/playlist?list=PLk51OcRoDPHbXE_iVwmG_UwmsYwNOPoEP
    - [ ] [Using GitHub Actions - Part 3 / 3](https://youtu.be/EjAK6SiuICI)
 - [ ] 11 Deployment to Production environment using GitHub Actions
    - [ ] Render Setup - Part 1 / 2  (production) 
+   - [ ] Using GitHub Actions - Part 2 / 3
+   - [ ] Using GitHub Actions (Troubleshooting) - Part 3 / 3
