@@ -32,6 +32,10 @@ https://youtube.com/playlist?list=PLk51OcRoDPHbXE_iVwmG_UwmsYwNOPoEP
 
 ### Demo
 
-This demo tests loading the Region 7 provinces and municipalities Firestore data only. (To follow updating full UI references of "bicol" text in later updates).
+This demo tests loading the region we used throughout the tutorials (Region 7) provinces and municipalities Firestore data only. (To follow updating full UI references of "bicol" text in later updates).
 
+#### Official, Production Demo
 https://region7-tutorial.github.io/
+
+#### Development Version Demo
+https://region7-tutorial-dev.web.app
