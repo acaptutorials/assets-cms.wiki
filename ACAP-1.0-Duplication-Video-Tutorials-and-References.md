@@ -32,6 +32,6 @@ https://youtube.com/playlist?list=PLk51OcRoDPHbXE_iVwmG_UwmsYwNOPoEP
 
 ### Output Demo
 
-Testing Region 7 provinces and municipalities data only. (Full UI references to "bicol" text will be fixed in later updates).
+Testing Region 7 provinces and municipalities Firestore data only. (Full UI references to "bicol" text will be fixed in later updates).
 
 https://region7-tutorial.github.io/
