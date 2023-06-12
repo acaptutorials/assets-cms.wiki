@@ -30,8 +30,8 @@ https://youtube.com/playlist?list=PLk51OcRoDPHbXE_iVwmG_UwmsYwNOPoEP
    - [ ] [Website Deployment to GitHub Pages - Part 2 / 3](https://youtu.be/ugygzvLUynI)
    - [ ] [Post-Processing from GitHub Pages - Part 3 / 3](https://youtu.be/qfjZtXV-8KA)
 
-### Output Demo
+### Output
 
-Testing Region 7 provinces and municipalities Firestore data only. (Full UI references to "bicol" text will be fixed in later updates).
+This demo tests loading the Region 7 provinces and municipalities Firestore data only. (Full UI references to "bicol" text will be fixed in later updates).
 
 https://region7-tutorial.github.io/
