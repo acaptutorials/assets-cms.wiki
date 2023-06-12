@@ -4,6 +4,7 @@ https://youtube.com/playlist?list=PLk51OcRoDPHbXE_iVwmG_UwmsYwNOPoEP
 ### Tutorials
 
 - [ACAP 1.0 Duplication for New Regions Running on Localhost (Development)](https://acaptutorials.github.io/assets-cms/posts/post/?id=Teo2m6os7LZtsEi0nGWw)
+- [Initial ACAP 1.0 Duplication Checklist](https://acaptutorials.github.io/assets-cms/posts/post/?id=83Nc7KofhEU91LJOOtQd)
 
 ### Video List
 
