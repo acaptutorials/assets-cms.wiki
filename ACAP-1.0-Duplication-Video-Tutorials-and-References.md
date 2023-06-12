@@ -30,6 +30,8 @@ https://youtube.com/playlist?list=PLk51OcRoDPHbXE_iVwmG_UwmsYwNOPoEP
    - [ ] [Website Deployment to GitHub Pages - Part 2 / 3](https://youtu.be/ugygzvLUynI)
    - [ ] [Post-Processing from GitHub Pages - Part 3 / 3](https://youtu.be/qfjZtXV-8KA)
 
-### Output
+### Output Demo
+
+Testing Region 7 provinces and municipalities data.
 
 https://region7-tutorial.github.io/
