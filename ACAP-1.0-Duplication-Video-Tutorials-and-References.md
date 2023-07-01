@@ -2,7 +2,18 @@
 
 This wiki discusses the development and cloud deployment approaches and strategies used with [ACAP-Bicol v1.0](https://amia-cis.github.io/). This page aims to serve as go-to reference for demonstrating technical methods in videos under the [Playlist](#playlist).
 
-To proceed:
+### Playlist
+https://youtube.com/playlist?list=PLk51OcRoDPHbXE_iVwmG_UwmsYwNOPoEP
+
+### Tutorials
+
+- [ACAP 1.0 Duplication for New Regions Running on Localhost (Development)](https://acaptutorials.github.io/assets-cms/posts/post/?id=Teo2m6os7LZtsEi0nGWw)
+
+### Checklist
+
+- [Initial ACAP 1.0 Duplication Checklist](https://acaptutorials.github.io/assets-cms/posts/post/?id=83Nc7KofhEU91LJOOtQd)
+
+### How to Proceed
 
 1. Quickly view and skim thru the videos under the playlist to get a quick grasp and summary of how ACAP-Bicol is initialized for local development to online (live) deployment.
 
@@ -25,17 +36,6 @@ To proceed:
       - [ ] [Render Setup - Part 1 / 2](https://youtu.be/_Ese9uCXizE)  (production) 
       - [ ] [Website Deployment to GitHub Pages - Part 2 / 3](https://youtu.be/ugygzvLUynI)
       - [ ] [Post-Processing from GitHub Pages - Part 3 / 3](https://youtu.be/qfjZtXV-8KA)
-
-### Playlist
-https://youtube.com/playlist?list=PLk51OcRoDPHbXE_iVwmG_UwmsYwNOPoEP
-
-### Tutorials
-
-- [ACAP 1.0 Duplication for New Regions Running on Localhost (Development)](https://acaptutorials.github.io/assets-cms/posts/post/?id=Teo2m6os7LZtsEi0nGWw)
-
-### Checklist
-
-- [Initial ACAP 1.0 Duplication Checklist](https://acaptutorials.github.io/assets-cms/posts/post/?id=83Nc7KofhEU91LJOOtQd)
 
 ### Video List
 
