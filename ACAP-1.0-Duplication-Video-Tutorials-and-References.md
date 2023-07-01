@@ -1,6 +1,6 @@
 ## Introduction
 
-This wiki discusses the development and cloud deployment approaches and strategies used with [ACAP-Bicol v1.0](https://amia-cis.github.io/). This page aims to serve as go-to reference for demonstrating technical methods in videos under the [Playlist](#playlist).
+This wiki discusses the development and cloud deployment approaches and strategies used with [ACAP-Bicol v1.0](https://amia-cis.github.io/). This page aims to serve as the go-to reference for demonstrating technical methods in videos under the [Playlist](#playlist).
 
 ### Tutorials
 
