@@ -23,7 +23,7 @@ https://youtube.com/playlist?list=PLk51OcRoDPHbXE_iVwmG_UwmsYwNOPoEP
       - [ ] [07 Initialize Firebase (Firestore, Storage, Authentication)](https://youtu.be/gJESQaT0IBQ)
       - [ ] [08 **Server** setup for localhost development](https://youtu.be/yse71BamaoI) (Testing on Region 7)
       - [ ] [09 **Client** setup for localhost development](https://youtu.be/f3icH3jmnTo) (Testing on Region 7)
-   - Run your client + server ACAP on localhost. Visit and check [Initial ACAP 1.0 Duplication Checklist](https://acaptutorials.github.io/assets-cms/posts/post/?id=83Nc7KofhEU91LJOOtQd) to check if your ACAP initialization fits with success several success metrics for localhost development
+   - Run your client + server ACAP on localhost. Visit and check [Initial ACAP 1.0 Duplication Checklist](https://acaptutorials.github.io/assets-cms/posts/post/?id=83Nc7KofhEU91LJOOtQd) to see if your ACAP initialization fits with success several success metrics for localhost development
 
 3. Online deployment is next after finishing and wrapping up running ACAP on localhost.
    - Online deployment is quite flexible and you may use new methods, techniques and services which you may be more familiar with.
