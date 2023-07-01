@@ -15,7 +15,7 @@ https://youtube.com/playlist?list=PLk51OcRoDPHbXE_iVwmG_UwmsYwNOPoEP
 
 ### How to Proceed
 
-1. Quickly view and skim thru the videos under the playlist to get a quick grasp and summary of how ACAP-Bicol is initialized for local development to online (live) deployment.
+1. Quickly view and skim thru the videos under the [Playlist](#playlist) to get a quick grasp and summary of how ACAP-Bicol is initialized for local development to online (live) deployment.
 
 2. Initialize ACAP for your target region for localhost development by going thru the [Tutorials](#tutorials).
    - At this point, you may want to refer to the online video tutorials for more detailed demonstration on several topics related for ACAP's localhost development:
