@@ -17,7 +17,7 @@ https://youtube.com/playlist?list=PLk51OcRoDPHbXE_iVwmG_UwmsYwNOPoEP
 
 1. Quickly view and skim thru the videos under the [Playlist](#playlist) to get a quick grasp and summary of how ACAP-Bicol is initialized for local development to online (live) deployment.
 
-2. Initialize ACAP for your target region for localhost development by going thru the [Tutorials](#tutorials).
+2. Initialize ACAP for your target region for localhost development by going thru the [Tutorials](https://acaptutorials.github.io/assets-cms/posts/post/?id=Teo2m6os7LZtsEi0nGWw).
    - At this point, you may want to refer to the online video tutorials for more detailed demonstration on several topics related for ACAP's localhost development:
       - [ ] [06 Initialize the Source Code Repository - Part 1/2](https://youtu.be/37bKOdfIaBY)
       - [ ] [07 Initialize Firebase (Firestore, Storage, Authentication)](https://youtu.be/gJESQaT0IBQ)
