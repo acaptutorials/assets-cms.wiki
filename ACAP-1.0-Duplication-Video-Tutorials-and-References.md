@@ -10,7 +10,7 @@ This wiki discusses the development and cloud deployment approaches and strategi
 
 _(Please turn on the CC captions/subtitles and set the playback speed to 2x when watching the videos.)_
 
-https://youtube.com/playlist?list=PLk51OcRoDPHbXE_iVwmG_UwmsYwNOPoEP
+- https://youtube.com/playlist?list=PLk51OcRoDPHbXE_iVwmG_UwmsYwNOPoEP
 
 ### Checklist
 
