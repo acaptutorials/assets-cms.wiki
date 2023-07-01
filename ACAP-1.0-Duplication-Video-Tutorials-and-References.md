@@ -28,14 +28,14 @@ https://youtube.com/playlist?list=PLk51OcRoDPHbXE_iVwmG_UwmsYwNOPoEP
 3. Online deployment is next after finishing and wrapping up running ACAP on localhost.
    - Online deployment is quite flexible and you may use new methods, techniques and services which you may be more familiar with.
    - You may also follow ACAP's methods for these areas, which are described and demonstrated in more detail in the tutorial videos:
-      - [ ] **10 Deployment to Development Environment**
-      - [ ] [Render Setup - Part 1 / 3](https://youtu.be/IyGmWzoFPZE)  (development)
-      - [ ] [Initial Website Deployment to Firebase Hosting - Part 2 / 3](https://youtu.be/cV-9KszXEyw)
-      - [ ] [Using GitHub Actions - Part 3 / 3](https://youtu.be/EjAK6SiuICI)
-   - [ ] **11 Deployment to Production Environment**
-      - [ ] [Render Setup - Part 1 / 2](https://youtu.be/_Ese9uCXizE)  (production) 
-      - [ ] [Website Deployment to GitHub Pages - Part 2 / 3](https://youtu.be/ugygzvLUynI)
-      - [ ] [Post-Processing from GitHub Pages - Part 3 / 3](https://youtu.be/qfjZtXV-8KA)
+      - **10 Deployment to Development Environment**
+         - [ ] [Render Setup - Part 1 / 3](https://youtu.be/IyGmWzoFPZE)  (development)
+         - [ ] [Initial Website Deployment to Firebase Hosting - Part 2 / 3](https://youtu.be/cV-9KszXEyw)
+         - [ ] [Using GitHub Actions - Part 3 / 3](https://youtu.be/EjAK6SiuICI)
+      - **11 Deployment to Production Environment**
+         - [ ] [Render Setup - Part 1 / 2](https://youtu.be/_Ese9uCXizE)  (production) 
+         - [ ] [Website Deployment to GitHub Pages - Part 2 / 3](https://youtu.be/ugygzvLUynI)
+         - [ ] [Post-Processing from GitHub Pages - Part 3 / 3](https://youtu.be/qfjZtXV-8KA)
 
 ### Video List
 
