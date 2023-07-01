@@ -2,12 +2,12 @@
 
 This wiki discusses the development and cloud deployment approaches and strategies used with [ACAP-Bicol v1.0](https://amia-cis.github.io/). This page aims to serve as go-to reference for demonstrating technical methods in videos under the [Playlist](#playlist).
 
-### Playlist
-https://youtube.com/playlist?list=PLk51OcRoDPHbXE_iVwmG_UwmsYwNOPoEP
-
 ### Tutorials
 
 - [ACAP 1.0 Duplication for New Regions Running on Localhost (Development)](https://acaptutorials.github.io/assets-cms/posts/post/?id=Teo2m6os7LZtsEi0nGWw)
+
+### Playlist
+https://youtube.com/playlist?list=PLk51OcRoDPHbXE_iVwmG_UwmsYwNOPoEP
 
 ### Checklist
 
