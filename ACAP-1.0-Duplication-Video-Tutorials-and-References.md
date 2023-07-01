@@ -8,7 +8,7 @@ This wiki discusses the development and cloud deployment approaches and strategi
 
 ### Playlist
 
-_(Please turn on the CC captions/subtitles when watching the videos.)_
+_(Please turn on the CC captions/subtitles and set the playback speed to 2x when watching the videos.)_
 
 https://youtube.com/playlist?list=PLk51OcRoDPHbXE_iVwmG_UwmsYwNOPoEP
 
