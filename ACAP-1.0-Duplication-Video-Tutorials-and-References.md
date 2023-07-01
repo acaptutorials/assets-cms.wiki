@@ -1,3 +1,31 @@
+## Introduction
+
+This wiki discusses the development and cloud deployment approaches and strategies used with [ACAP-Bicol v1.0](https://amia-cis.github.io/). This page aims to serve as go-to reference for demonstrating technical methods in videos under the [Playlist](#playlist).
+
+To proceed:
+
+1. Quickly view and skim thru the videos under the playlist to get a quick grasp and summary of how ACAP-Bicol is initialized for local development to online (live) deployment.
+
+2. Initialize ACAP for your target region for localhost development by going thru the [Tutorials](#tutorials).
+   - At this point, you may want to refer to the online video tutorials for more detailed demonstration on several topics related for ACAP's localhost development:
+      - [ ] [06 Initialize the Source Code Repository - Part 1/2](https://youtu.be/37bKOdfIaBY)
+      - [ ] [07 Initialize Firebase (Firestore, Storage, Authentication)](https://youtu.be/gJESQaT0IBQ)
+      - [ ] [08 **Server** setup for localhost development](https://youtu.be/yse71BamaoI) (Testing on Region 7)
+      - [ ] [09 **Client** setup for localhost development](https://youtu.be/f3icH3jmnTo) (Testing on Region 7)
+   - Run your client + server ACAP on localhost. Visit and check [Initial ACAP 1.0 Duplication Checklist](https://acaptutorials.github.io/assets-cms/posts/post/?id=83Nc7KofhEU91LJOOtQd) to check if your ACAP initialization fits with success several success metrics for localhost development
+
+3. Online deployment is next after finishing and wrapping up running ACAP on localhost.
+   - Online deployment is quite flexible and you may use new methods, techniques and services which you may be more familiar with.
+   - You may also follow ACAP's methods for these areas, which are described and demonstrated in more detail in the tutorial videos:
+      - [ ] **10 Deployment to Development Environment**
+      - [ ] [Render Setup - Part 1 / 3](https://youtu.be/IyGmWzoFPZE)  (development)
+      - [ ] [Initial Website Deployment to Firebase Hosting - Part 2 / 3](https://youtu.be/cV-9KszXEyw)
+      - [ ] [Using GitHub Actions - Part 3 / 3](https://youtu.be/EjAK6SiuICI)
+   - [ ] **11 Deployment to Production Environment**
+      - [ ] [Render Setup - Part 1 / 2](https://youtu.be/_Ese9uCXizE)  (production) 
+      - [ ] [Website Deployment to GitHub Pages - Part 2 / 3](https://youtu.be/ugygzvLUynI)
+      - [ ] [Post-Processing from GitHub Pages - Part 3 / 3](https://youtu.be/qfjZtXV-8KA)
+
 ### Playlist
 https://youtube.com/playlist?list=PLk51OcRoDPHbXE_iVwmG_UwmsYwNOPoEP
 
