@@ -18,7 +18,7 @@ _(Please turn on the CC captions/subtitles and set the playback speed to 2x when
 
 ### Requirements
 
-- [ACAP Local Development Requirements](https://acaptutorials.github.io/assets-cms/posts/post/?id=GcbgDmEmkDoGTWgM8SYZ)
+- [ACAP 1.0 Local Development Requirements](https://acaptutorials.github.io/assets-cms/posts/post/?id=GcbgDmEmkDoGTWgM8SYZ)
 
 ### How to Proceed
 
