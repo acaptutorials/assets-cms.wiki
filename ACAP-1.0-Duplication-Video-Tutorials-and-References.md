@@ -16,6 +16,10 @@ _(Please turn on the CC captions/subtitles and set the playback speed to 2x when
 
 - [Initial ACAP 1.0 Duplication Checklist](https://acaptutorials.github.io/assets-cms/posts/post/?id=83Nc7KofhEU91LJOOtQd)
 
+### Requirements
+
+- [ACAP Local Development Requirements](https://acaptutorials.github.io/assets-cms/posts/post/?id=GcbgDmEmkDoGTWgM8SYZ)
+
 ### How to Proceed
 
 1. Quickly view and skim thru the videos under the [Playlist](#playlist) section to get a quick grasp and summary of how ACAP-Bicol is initialized for local development to online (live) deployment.
